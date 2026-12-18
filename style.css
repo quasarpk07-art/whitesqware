@@ -1,0 +1,599 @@
+* {
+    box-sizing: border-box
+}
+
+html {
+    scroll-behavior: smooth
+}
+
+body {
+    margin: 0;
+    background: #f4f4f4;
+    color: #777;
+    font: 13px/1.5 Arial, sans-serif
+}
+
+.page {
+    width: min(780px, calc(100% - 36px));
+    margin: 20px auto 0;
+    background: #fff;
+    box-shadow: 0 0 22px #00000008
+}
+
+header {
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 12px
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #777;
+    text-decoration: none;
+    font-size: 20px
+}
+
+.logo i {
+    width: 15px;
+    height: 15px;
+    border: 2px solid #25bfd7;
+    display: inline-block
+}
+
+form {
+    display: flex;
+    height: 25px
+}
+
+input {
+    width: 115px;
+    border: 1px solid #eee;
+    background: #f8f8f8;
+    padding: 5px;
+    font-size: 10px
+}
+
+button {
+    border: 0;
+    background: #25bfd7;
+    color: #fff;
+    font-size: 10px;
+    font-weight: bold;
+    padding: 0 10px
+}
+
+nav {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    background: #f7f7f7;
+    border: 1px solid #e8e8e8;
+    margin-bottom: 20px
+}
+
+nav a {
+    text-align: center;
+    text-decoration: none;
+    color: #999;
+    font-size: 9px;
+    font-weight: bold;
+    padding: 9px 2px;
+    border-right: 1px solid #eee
+}
+
+nav a.active,
+nav a:hover {
+    background: #25bfd7;
+    color: #fff
+}
+
+.hero {
+    height: 205px;
+    background: #dedede;
+    padding: 23px 24px
+}
+
+.hero h1 {
+    margin: 0;
+    color: #555;
+    font-size: clamp(24px, 4vw, 34px);
+    line-height: 1.15;
+    font-weight: 300;
+    text-transform: uppercase;
+    letter-spacing: -1px
+}
+
+.hero p {
+    margin: 5px 0;
+    color: #888;
+    font-size: 14px
+}
+
+.tabs {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background: #f4f4f4;
+    border-bottom: 1px solid #e5e5e5;
+    margin-bottom: 20px
+}
+
+.tabs a {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 7px 8px;
+    color: #888;
+    text-decoration: none;
+    font-size: 9px;
+    font-weight: bold
+}
+
+.tabs b {
+    display: grid;
+    place-items: center;
+    width: 17px;
+    height: 17px;
+    background: #999;
+    color: white
+}
+
+.tabs .chosen {
+    color: #25bfd7
+}
+
+.tabs .chosen b {
+    background: #25bfd7
+}
+
+.two {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px
+}
+
+.three {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 24px
+}
+
+article {
+    min-width: 0
+}
+
+h2 {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 0 0 10px;
+    font-size: 10px;
+    color: #777;
+    white-space: nowrap
+}
+
+h2:before {
+    content: '';
+    width: 10px;
+    height: 10px;
+    background: #25bfd7;
+    flex: none
+}
+
+h2:after {
+    content: '';
+    height: 8px;
+    flex: 1;
+    background: repeating-linear-gradient(135deg, #eee 0 2px, #fff 2px 4px)
+}
+
+p {
+    margin: 0 0 8px;
+    font-size: 10px;
+    line-height: 1.45
+}
+
+a {
+    color: #666
+}
+
+.media {
+    display: grid;
+    grid-template-columns: 86px 1fr;
+    gap: 11px
+}
+
+.placeholder {
+    height: 86px;
+    background: #e7e7e7;
+    border: 1px solid #d3d3d3;
+    display: grid;
+    place-items: center;
+    color: #c5c5c5;
+    font-size: 24px;
+    font-weight: bold
+}
+
+.portrait {
+    background: #e3e3e3
+}
+
+.person {
+    display: grid;
+    grid-template-columns: 31px 1fr;
+    gap: 7px;
+    margin-bottom: 7px
+}
+
+.person i {
+    height: 31px;
+    background: #e7e7e7;
+    border: 1px solid #d8d8d8;
+    display: grid;
+    place-items: center;
+    font-style: normal;
+    color: #aaa
+}
+
+.person b {
+    font-size: 9px;
+    font-weight: normal
+}
+
+.person p {
+    margin: 0
+}
+
+.clients {
+    margin-top: 22px;
+    padding-bottom: 22px
+}
+
+.logos {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    align-items: center;
+    text-align: center;
+    padding: 8px 10px 0;
+    color: #dedede;
+    font-size: 40px;
+    font-weight: bold
+}
+
+.creative {
+    font-size: 12px;
+    line-height: 1
+}
+
+.creative:first-line {
+    font-size: 12px
+}
+
+footer {
+    background: #777;
+    color: #eee;
+    padding: 18px 10px 20px;
+    display: grid;
+    grid-template-columns: 1.35fr .8fr .9fr 1.15fr;
+    gap: 16px
+}
+
+footer h3 {
+    margin: 0 0 8px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #929292;
+    color: #fff;
+    font-size: 10px
+}
+
+footer p,
+footer small {
+    font-size: 9px;
+    color: #ddd;
+    line-height: 1.45
+}
+
+.sitemap {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3px 8px
+}
+
+.sitemap a {
+    font-size: 9px;
+    color: #eee;
+    text-decoration: none
+}
+
+.social {
+    display: flex;
+    gap: 5px
+}
+
+.social b {
+    width: 20px;
+    height: 20px;
+    background: #25bfd7;
+    color: white;
+    display: grid;
+    place-items: center;
+    font-size: 10px
+}
+
+.social b:nth-child(2) {
+    background: #378bd1
+}
+
+.social b:nth-child(3) {
+    background: #df6256
+}
+
+.social b:nth-child(4) {
+    background: #bd719b
+}
+
+.footlogo {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end
+}
+
+.footlogo .logo {
+    color: #eee;
+    font-size: 18px
+}
+
+.footlogo .logo i {
+    border-color: #eee
+}
+
+.footlogo small {
+    margin-top: 18px;
+    text-align: right
+}
+
+@media(max-width:620px) {
+    .page {
+        width: calc(100% - 20px);
+        margin-top: 10px
+    }
+
+    header {
+        padding: 4px 0 12px
+    }
+
+    .logo {
+        font-size: 18px
+    }
+
+    nav {
+        grid-template-columns: repeat(4, 1fr)
+    }
+
+    nav a {
+        padding: 10px 2px
+    }
+
+    .hero {
+        height: 170px;
+        padding: 18px
+    }
+
+    .hero h1 {
+        font-size: 25px
+    }
+
+    .tabs {
+        grid-template-columns: repeat(2, 1fr)
+    }
+
+    .tabs a {
+        min-height: 32px
+    }
+
+    .two,
+    .three {
+        grid-template-columns: 1fr;
+        gap: 20px
+    }
+
+    .media {
+        grid-template-columns: 92px 1fr
+    }
+
+    .placeholder {
+        height: 92px
+    }
+
+    .logos {
+        grid-template-columns: repeat(4, 1fr);
+        row-gap: 5px
+    }
+
+    footer {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px 14px
+    }
+
+    .footlogo {
+        align-items: flex-start
+    }
+
+    .footlogo small {
+        text-align: left
+    }
+}
+
+@media(max-width:360px) {
+    input {
+        width: 85px
+    }
+
+    .media {
+        grid-template-columns: 1fr
+    }
+
+    .placeholder {
+        max-width: 120px
+    }
+
+    .logos {
+        grid-template-columns: repeat(3, 1fr)
+    }
+}
+
+/* Тёмная цветовая тема с белыми кнопками */
+body {
+    background: #202020;
+    color: #e5e5e5
+}
+
+.page {
+    background: #303030;
+    box-shadow: 0 0 24px #00000055
+}
+
+.logo {
+    color: #f1f1f1
+}
+
+.logo i {
+    border-color: #fff
+}
+
+input {
+    background: #444;
+    border: 1px solid #666;
+    color: #fff
+}
+
+input::placeholder {
+    color: #bbb
+}
+
+button {
+    background: #fff;
+    color: #252525;
+    border: 1px solid #fff;
+    cursor: pointer
+}
+
+nav {
+    background: #383838;
+    border-color: #505050
+}
+
+nav a {
+    color: #ccc;
+    border-color: #505050
+}
+
+nav a.active,
+nav a:hover {
+    background: #fff;
+    color: #222
+}
+
+.hero {
+    background: #454545
+}
+
+.hero h1 {
+    color: #fff
+}
+
+.hero p {
+    color: #ddd
+}
+
+.tabs {
+    background: #383838;
+    border-color: #555
+}
+
+.tabs a {
+    color: #ddd
+}
+
+.tabs b {
+    background: #666;
+    color: #fff
+}
+
+.tabs .chosen {
+    color: #fff
+}
+
+.tabs .chosen b {
+    background: #fff;
+    color: #222
+}
+
+h2 {
+    color: #eee
+}
+
+h2:before {
+    background: #fff
+}
+
+h2:after {
+    background: repeating-linear-gradient(135deg, #555 0 2px, #383838 2px 4px)
+}
+
+a {
+    color: #fff
+}
+
+.placeholder,
+.person i {
+    background: #494949;
+    border-color: #666;
+    color: #ddd
+}
+
+.portrait {
+    background: #414141
+}
+
+.logos {
+    color: #777
+}
+
+footer {
+    background: #171717;
+    color: #eee
+}
+
+footer h3 {
+    border-color: #555
+}
+
+footer p,
+footer small {
+    color: #ccc
+}
+
+.sitemap a {
+    color: #eee
+}
+
+.social b,
+.social b:nth-child(2),
+.social b:nth-child(3),
+.social b:nth-child(4) {
+    background: #fff;
+    color: #222
+}
+
+.footlogo .logo {
+    color: #eee
+}
+
+.footlogo .logo i {
+    border-color: #fff
+}
